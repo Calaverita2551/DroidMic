@@ -1,0 +1,17 @@
+﻿DroidMic para Windows - Créditos / Credits
+
+Hecho en Rust con egui/eframe, cpal, tray-icon, aes-gcm, qrcode y otras librerías libres.
+Built in Rust with egui/eframe, cpal, tray-icon, aes-gcm, qrcode and other open source libraries.
+Sus licencias completas están en THIRD_PARTY_LICENSES.txt.
+Their full licenses are in THIRD_PARTY_LICENSES.txt.
+
+Las letras incluidas por egui tienen sus propias licencias (SIL OFL 1.1, Ubuntu Font Licence y otras).
+Fonts bundled by egui have their own licenses (SIL OFL 1.1, Ubuntu Font Licence and others).
+
+VB-CABLE
+De VB-Audio, es donationware y se instala aparte. No forma parte de DroidMic.
+By VB-Audio, donationware, installed separately. Not part of DroidMic.
+https://www.vb-cable.com
+
+Windows es una marca de Microsoft y Android es una marca de Google LLC.
+Windows is a trademark of Microsoft; Android is a trademark of Google LLC.
